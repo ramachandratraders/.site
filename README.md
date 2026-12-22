@@ -1,30 +1,52 @@
-# Ramachandra Traders — Website
+# Ramachandra Traders
 
-Official website for **Ramachandra Traders**, a tiles, paints, electricals,
-sanitary and hardware shop at Tikiripada, Khandapada, Nayagarh, Odisha.
+A business website for Ramachandra Traders, a local shop in
+Tikiripada, Khandapada, Nayagarh, Odisha.
 
-## Why this site exists
+The website helps customers explore products, check available
+brands and contact the shop directly.
 
-- Give local customers one place to see what the shop stocks and the brands it carries.
-- Make it easy to call, message on WhatsApp or get directions to the shop.
-- Show timings, location and customer reviews so people can find and trust the store.
+## Live Website
+
+[Visit Website](https://ramachandratraders.github.io/.site/)
 
 ## Features
 
-- Product catalogue across five categories: tiles, paints, electricals, pipes & sanitary, and interiors.
-- Brand showcase with product images and a full-size image viewer.
-- WhatsApp enquiry buttons, click-to-call and Google Maps directions.
-- Customer reviews, shop timings and FAQ section.
-- SEO metadata, sitemap, Open Graph tags and local business structured data.
-- Mobile-first responsive layout with a sticky Call / WhatsApp bar.
+- Product catalogue across five categories
+- Brand showcase with product images
+- Fullscreen image viewer
+- WhatsApp enquiries and direct calling
+- Google Maps directions
+- Customer reviews and FAQs
+- Business hours and contact information
+- Responsive design for mobile and desktop
 
-## How it works
+## Tech Stack
 
-- A simple one-page website built with plain HTML, CSS and JavaScript.
-- No backend, database or build step — it runs directly in the browser.
-- Products, brands, reviews, FAQs and contact details are arranged in sections on a single scrolling page.
-- Hosted on GitHub Pages and works on both mobile and desktop.
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
 
-## Live site
+## Project Structure
 
-https://ramachandratraders.github.io/.site/
+    images/           Product images and branding
+    css/              Website styles
+    js/               Components and configuration
+    index.html        Main webpage
+    robots.txt        Search engine instructions
+    sitemap.xml       Website sitemap
+    site.webmanifest  Web app configuration
+
+## How It Works
+
+Customers can browse product categories, explore brands and
+contact the shop through WhatsApp or phone.
+
+The website runs entirely in the browser without a backend
+or database.
+
+## Development
+
+Developed by [Suryakanta Pradhan](https://github.com/laxtline)
+for Ramachandra Traders.
