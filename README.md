@@ -3,8 +3,6 @@
 Official website for **Ramachandra Traders**, a tiles, paints, electricals,
 sanitary and hardware shop at Tikiripada, Khandapada, Nayagarh, Odisha.
 
-![Ramachandra Traders website preview](images/og-1200x630.jpg)
-
 ## Why this site exists
 
 - Give local customers one place to see what the shop stocks and the brands it carries.
